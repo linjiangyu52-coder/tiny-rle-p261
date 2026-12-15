@@ -1,2 +1,5 @@
-# tiny-rle-p261
-Tiny RLE: Shortest Node 22 Run-Length Encoder Wins - make.fun entry
+# Tiny RLE in 156 bytes: one regex eats the T line and counts every run
+
+![make.fun competition](https://make.fun/badge/u-bryanphan-tiny-rle-shortest-node-22-run-length-a7ee009e.svg)
+![rank](https://make.fun/badge/u-bryanphan-tiny-rle-shortest-node-22-run-length-a7ee009e/linjiangyu52-coder/tiny-rle-p261/rank.svg)
+![reward](https://make.fun/badge/u-bryanphan-tiny-rle-shortest-node-22-run-length-a7ee009e/linjiangyu52-coder/tiny-rle-p261/reward.svg)
